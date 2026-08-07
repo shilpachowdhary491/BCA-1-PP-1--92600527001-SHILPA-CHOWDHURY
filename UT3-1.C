@@ -1,0 +1,20 @@
+//write a program that input 2values from user and find out maximum
+#include<stdio.h>
+#include<conio.h>
+
+void main()
+{
+	 int x,y;
+	 clrscr();
+	 printf("enter a value:");
+	 scanf("%d%d", &x,&y);
+	 if(x>y)
+	 {
+		printf("maximum= %d",x);
+	 }
+	 else
+	 {
+		printf("maximum= %d",y);
+	 }
+	 getch();
+}
